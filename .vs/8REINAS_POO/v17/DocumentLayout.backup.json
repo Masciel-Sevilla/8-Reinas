@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Downloads\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\C#\\8REINAS_POO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D73D17D9-CF65-448D-AEC5-C02A82F3D8C1}|8REINAS_POO\\8REINAS_POO.csproj|c:\\users\\asus\\downloads\\proyectos finales  poo - guacanes, quilca, sevilla, ullco\\proyectos finales  poo - guacanes, quilca, sevilla, ullco\\c#\\8reinas_poo\\8reinas_poo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D73D17D9-CF65-448D-AEC5-C02A82F3D8C1}|8REINAS_POO\\8REINAS_POO.csproj|solutionrelative:8reinas_poo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D73D17D9-CF65-448D-AEC5-C02A82F3D8C1}|8REINAS_POO\\8REINAS_POO.csproj|c:\\users\\asus\\downloads\\proyectos finales  poo - guacanes, quilca, sevilla, ullco\\proyectos finales  poo - guacanes, quilca, sevilla, ullco\\c#\\8reinas_poo\\8reinas_poo\\reina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D73D17D9-CF65-448D-AEC5-C02A82F3D8C1}|8REINAS_POO\\8REINAS_POO.csproj|solutionrelative:8reinas_poo\\reina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Downloads\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\C#\\8REINAS_POO\\8REINAS_POO\\Form1.cs",
+              "RelativeDocumentMoniker": "8REINAS_POO\\Form1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Downloads\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\C#\\8REINAS_POO\\8REINAS_POO\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "8REINAS_POO\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T00:32:10.871Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reina.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Downloads\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\C#\\8REINAS_POO\\8REINAS_POO\\Reina.cs",
+              "RelativeDocumentMoniker": "8REINAS_POO\\Reina.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Downloads\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\Proyectos Finales  POO - Guacanes, Quilca, Sevilla, Ullco\\C#\\8REINAS_POO\\8REINAS_POO\\Reina.cs",
+              "RelativeToolTip": "8REINAS_POO\\Reina.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T00:32:11.14Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
